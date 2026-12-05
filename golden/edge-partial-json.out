@@ -1,0 +1,141 @@
+{
+ "events": 8,
+ "findings": [
+  {
+   "file": "samples/edge-partial.json",
+   "index": 1,
+   "event_id": null,
+   "rule": "DSC004",
+   "severity": "WARN",
+   "message": "receiving with disposition 'None', expected 'in_progress'"
+  },
+  {
+   "file": "samples/edge-partial.json",
+   "index": 1,
+   "event_id": null,
+   "rule": "ORD001",
+   "severity": "WARN",
+   "message": "https://id.gs1.org/01/09520000123451/21/DEMO0001 has no earlier commissioning event"
+  },
+  {
+   "file": "samples/edge-partial.json",
+   "index": 1,
+   "event_id": null,
+   "rule": "ORD006",
+   "severity": "WARN",
+   "message": "urn:epc:id:sscc:9520000.0000000200 is received with no earlier shipping event"
+  },
+  {
+   "file": "samples/edge-partial.json",
+   "index": 1,
+   "event_id": null,
+   "rule": "ORD006",
+   "severity": "WARN",
+   "message": "https://id.gs1.org/01/09520000123451/21/DEMO0001 is received with no earlier shipping event"
+  },
+  {
+   "file": "samples/edge-partial.json",
+   "index": 2,
+   "event_id": null,
+   "rule": "ORD001",
+   "severity": "WARN",
+   "message": "urn:epc:id:sgtin:9520000.012345.DEMO%2F1 has no earlier commissioning event"
+  },
+  {
+   "file": "samples/edge-partial.json",
+   "index": 2,
+   "event_id": null,
+   "rule": "SCH005",
+   "severity": "WARN",
+   "message": "bizStep 'flying' is not in the built-in CBV list"
+  },
+  {
+   "file": "samples/edge-partial.json",
+   "index": 2,
+   "event_id": null,
+   "rule": "SCH005",
+   "severity": "WARN",
+   "message": "disposition 'hovering' is not in the built-in CBV list"
+  },
+  {
+   "file": "samples/edge-partial.json",
+   "index": 2,
+   "event_id": null,
+   "rule": "SCH006",
+   "severity": "WARN",
+   "message": "eventTimeZoneOffset +01:00 differs from the offset in eventTime"
+  },
+  {
+   "file": "samples/edge-partial.json",
+   "index": 3,
+   "event_id": null,
+   "rule": "ID001",
+   "severity": "ERROR",
+   "message": "urn:epc:class:lgtin:9520000.01234.DEMOLOT1: lgtin company prefix + item reference must be 13 digits, got 12"
+  },
+  {
+   "file": "samples/edge-partial.json",
+   "index": 3,
+   "event_id": null,
+   "rule": "ID003",
+   "severity": "ERROR",
+   "message": "urn:epc:id:sgtin:9520000.012345.DEMO\u00e90001: serial 'DEMO\u00e90001' has characters outside GS1 set 82: \u00e9"
+  },
+  {
+   "file": "samples/edge-partial.json",
+   "index": 5,
+   "event_id": null,
+   "rule": "DSC003",
+   "severity": "ERROR",
+   "message": "shipping event has no owning_party destination"
+  },
+  {
+   "file": "samples/edge-partial.json",
+   "index": 5,
+   "event_id": null,
+   "rule": "DSC005",
+   "severity": "WARN",
+   "message": "urn:epc:id:sgtin:9520000.012345.DEMO0300 expires on 2026-01-31, before the shipping date 2026-03-02"
+  },
+  {
+   "file": "samples/edge-partial.json",
+   "index": 5,
+   "event_id": null,
+   "rule": "ID001",
+   "severity": "ERROR",
+   "message": "urn:epc:id:sgln:9520000.0002.0: sgln company prefix + location reference must be 12 digits, got 11"
+  },
+  {
+   "file": "samples/edge-partial.json",
+   "index": 6,
+   "event_id": null,
+   "rule": "ORD005",
+   "severity": "ERROR",
+   "message": "eventTime 2099-01-01T00:00:00Z is later than now (2026-06-01T00:00:00+00:00)"
+  },
+  {
+   "file": "samples/edge-partial.json",
+   "index": 7,
+   "event_id": null,
+   "rule": "SCH001",
+   "severity": "ERROR",
+   "message": "unknown event type 'FooEvent'"
+  },
+  {
+   "file": "samples/edge-partial.json",
+   "index": 8,
+   "event_id": null,
+   "rule": "SCH001",
+   "severity": "ERROR",
+   "message": "unknown event type 'None'"
+  }
+ ],
+ "summary": {
+  "files": [
+   "samples/edge-partial.json"
+  ],
+  "profile": "dscsa",
+  "errors": 7,
+  "warnings": 9
+ }
+}

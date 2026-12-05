@@ -1,0 +1,60 @@
+[
+ {
+  "id": "urn:epc:id:sscc:9520000.0000000001",
+  "children": [
+   {
+    "id": "urn:epc:id:sgtin:9520000.012345.DEMO0001",
+    "children": []
+   },
+   {
+    "id": "urn:epc:id:sgtin:9520000.012345.DEMO0002",
+    "children": []
+   },
+   {
+    "id": "urn:epc:id:sgtin:9520000.012345.DEMO0003",
+    "children": []
+   },
+   {
+    "id": "urn:epc:id:sgtin:9520000.012345.DEMO0004",
+    "children": []
+   },
+   {
+    "id": "urn:epc:id:sgtin:9520000.012345.DEMO0005",
+    "children": []
+   },
+   {
+    "id": "urn:epc:id:sgtin:9520000.012345.DEMO0006",
+    "children": []
+   }
+  ]
+ },
+ {
+  "id": "urn:epc:id:sscc:9520000.0000000002",
+  "children": [
+   {
+    "id": "urn:epc:id:sgtin:9520000.012345.DEMO0007",
+    "children": []
+   },
+   {
+    "id": "urn:epc:id:sgtin:9520000.012345.DEMO0008",
+    "children": []
+   },
+   {
+    "id": "urn:epc:id:sgtin:9520000.012345.DEMO0009",
+    "children": []
+   },
+   {
+    "id": "urn:epc:id:sgtin:9520000.012345.DEMO0010",
+    "children": []
+   },
+   {
+    "id": "urn:epc:id:sgtin:9520000.012345.DEMO0011",
+    "children": []
+   },
+   {
+    "id": "urn:epc:id:sgtin:9520000.012345.DEMO0012",
+    "children": []
+   }
+  ]
+ }
+]

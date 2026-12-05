@@ -1,0 +1,16 @@
+samples/bad.json#4: AGG001 ERROR child urn:epc:id:sgtin:9520000.012345.DEMO0003 is already in urn:epc:id:sscc:9520000.0000000001
+samples/bad.json#5: AGG002 ERROR DELETE names child urn:epc:id:sgtin:9520000.012345.DEMO0001, which is not in urn:epc:id:sscc:9520000.0000000002
+samples/bad.json#6: AGG003 ERROR parent urn:epc:id:sscc:9520000.0000000003 is also a child
+samples/bad.json#7: ORD002 ERROR urn:epc:id:sgtin:9520000.012345.DEMO0001 is commissioned twice
+samples/bad.json#8: ORD001 ERROR urn:epc:id:sgtin:9520000.012345.DEMO0099 has no earlier commissioning event
+samples/bad.json#11: ORD003 ERROR event on urn:epc:id:sgtin:9520000.012345.DEMO0005 after its decommissioning or destroying
+samples/bad.json#12: AGG006 WARN decommissioning of urn:epc:id:sscc:9520000.0000000001, which still has 2 children
+samples/bad.json#13: ORD004 ERROR recordTime 2026-03-02T11:00:00-05:00 is earlier than eventTime 2026-03-02T11:13:00-05:00
+samples/bad.json#14: SCH002 ERROR ObjectEvent has no EPCs and no quantities
+samples/bad.json#15: SCH003 ERROR eventTime '2026-03-02T11:15:00' is not ISO 8601 with an offset
+samples/bad.json#16: SCH004 ERROR action 'MOVE' is not ADD, OBSERVE or DELETE
+samples/bad.json#17: ID001 ERROR urn:epc:id:sgtin:9520000.01234.DEMO0004: sgtin company prefix + item reference must be 13 digits, got 12
+samples/bad.json#18: ID002 ERROR https://id.gs1.org/01/09520000123452/21/DEMO0004: check digit of 09520000123452 is wrong, expected 1
+samples/bad.json#19: ID003 ERROR urn:epc:id:sgtin:9520000.012345.DEMO~0004: serial 'DEMO~0004' has characters outside GS1 set 82: ~
+samples/bad.json#20: ID004 ERROR urn:epc:id:sgtin:9520000.012345.DEMO0004 appears twice in epcList
+samples/bad.json: 22 events, 14 ERROR, 1 WARN (profile basic)

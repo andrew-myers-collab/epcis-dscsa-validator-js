@@ -1,0 +1,359 @@
+{
+ "@context": [
+  "https://ref.gs1.org/standards/epcis/epcis-context.jsonld"
+ ],
+ "type": "EPCISDocument",
+ "schemaVersion": "2.0",
+ "creationDate": "2026-03-02T10:00:00Z",
+ "epcisBody": {
+  "eventList": [
+   {
+    "type": "ObjectEvent",
+    "eventTime": "2026-03-02T11:01:00-05:00",
+    "eventTimeZoneOffset": "-05:00",
+    "action": "ADD",
+    "bizStep": "commissioning",
+    "epcList": [
+     "urn:epc:id:sgtin:9520000.012345.DEMO0001",
+     "urn:epc:id:sgtin:9520000.012345.DEMO0002",
+     "urn:epc:id:sgtin:9520000.012345.DEMO0003",
+     "urn:epc:id:sgtin:9520000.012345.DEMO0004"
+    ],
+    "bizLocation": {
+     "id": "urn:epc:id:sgln:9520000.00001.0"
+    },
+    "ilmd": {
+     "cbvmda:lotNumber": "DEMOLOT9",
+     "cbvmda:itemExpirationDate": "2028-03-31"
+    }
+   },
+   {
+    "type": "AggregationEvent",
+    "eventTime": "2026-03-02T11:02:00-05:00",
+    "eventTimeZoneOffset": "-05:00",
+    "action": "ADD",
+    "bizStep": "packing",
+    "parentID": "urn:epc:id:sscc:9520000.0000000001",
+    "childEPCs": [
+     "urn:epc:id:sgtin:9520000.012345.DEMO0001",
+     "urn:epc:id:sgtin:9520000.012345.DEMO0003"
+    ],
+    "bizLocation": {
+     "id": "urn:epc:id:sgln:9520000.00001.0"
+    }
+   },
+   {
+    "type": "AggregationEvent",
+    "eventTime": "2026-03-02T11:03:00-05:00",
+    "eventTimeZoneOffset": "-05:00",
+    "action": "ADD",
+    "bizStep": "packing",
+    "parentID": "urn:epc:id:sscc:9520000.0000000002",
+    "childEPCs": [
+     "urn:epc:id:sgtin:9520000.012345.DEMO0002"
+    ],
+    "bizLocation": {
+     "id": "urn:epc:id:sgln:9520000.00001.0"
+    }
+   },
+   {
+    "type": "AggregationEvent",
+    "eventTime": "2026-03-02T11:04:00-05:00",
+    "eventTimeZoneOffset": "-05:00",
+    "action": "ADD",
+    "bizStep": "packing",
+    "parentID": "urn:epc:id:sscc:9520000.0000000002",
+    "childEPCs": [
+     "urn:epc:id:sgtin:9520000.012345.DEMO0003"
+    ],
+    "bizLocation": {
+     "id": "urn:epc:id:sgln:9520000.00001.0"
+    }
+   },
+   {
+    "type": "AggregationEvent",
+    "eventTime": "2026-03-02T11:05:00-05:00",
+    "eventTimeZoneOffset": "-05:00",
+    "action": "DELETE",
+    "bizStep": "unpacking",
+    "parentID": "urn:epc:id:sscc:9520000.0000000002",
+    "childEPCs": [
+     "urn:epc:id:sgtin:9520000.012345.DEMO0001"
+    ],
+    "bizLocation": {
+     "id": "urn:epc:id:sgln:9520000.00001.0"
+    }
+   },
+   {
+    "type": "AggregationEvent",
+    "eventTime": "2026-03-02T11:06:00-05:00",
+    "eventTimeZoneOffset": "-05:00",
+    "action": "ADD",
+    "bizStep": "packing",
+    "parentID": "urn:epc:id:sscc:9520000.0000000003",
+    "childEPCs": [
+     "urn:epc:id:sscc:9520000.0000000003"
+    ],
+    "bizLocation": {
+     "id": "urn:epc:id:sgln:9520000.00001.0"
+    }
+   },
+   {
+    "type": "ObjectEvent",
+    "eventTime": "2026-03-02T11:07:00-05:00",
+    "eventTimeZoneOffset": "-05:00",
+    "action": "ADD",
+    "bizStep": "commissioning",
+    "epcList": [
+     "urn:epc:id:sgtin:9520000.012345.DEMO0001"
+    ],
+    "bizLocation": {
+     "id": "urn:epc:id:sgln:9520000.00001.0"
+    },
+    "ilmd": {
+     "cbvmda:lotNumber": "DEMOLOT9",
+     "cbvmda:itemExpirationDate": "2028-03-31"
+    }
+   },
+   {
+    "type": "ObjectEvent",
+    "eventTime": "2026-03-02T11:08:00-05:00",
+    "eventTimeZoneOffset": "-05:00",
+    "action": "OBSERVE",
+    "bizStep": "inspecting",
+    "epcList": [
+     "urn:epc:id:sgtin:9520000.012345.DEMO0099"
+    ],
+    "bizLocation": {
+     "id": "urn:epc:id:sgln:9520000.00001.0"
+    }
+   },
+   {
+    "type": "ObjectEvent",
+    "eventTime": "2026-03-02T11:09:00-05:00",
+    "eventTimeZoneOffset": "-05:00",
+    "action": "ADD",
+    "bizStep": "commissioning",
+    "epcList": [
+     "urn:epc:id:sgtin:9520000.012345.DEMO0005"
+    ],
+    "bizLocation": {
+     "id": "urn:epc:id:sgln:9520000.00001.0"
+    },
+    "ilmd": {
+     "cbvmda:lotNumber": "DEMOLOT9"
+    }
+   },
+   {
+    "type": "ObjectEvent",
+    "eventTime": "2026-03-02T11:10:00-05:00",
+    "eventTimeZoneOffset": "-05:00",
+    "action": "OBSERVE",
+    "bizStep": "decommissioning",
+    "epcList": [
+     "urn:epc:id:sgtin:9520000.012345.DEMO0005"
+    ],
+    "bizLocation": {
+     "id": "urn:epc:id:sgln:9520000.00001.0"
+    }
+   },
+   {
+    "type": "ObjectEvent",
+    "eventTime": "2026-03-02T11:11:00-05:00",
+    "eventTimeZoneOffset": "-05:00",
+    "action": "OBSERVE",
+    "bizStep": "inspecting",
+    "epcList": [
+     "urn:epc:id:sgtin:9520000.012345.DEMO0005"
+    ],
+    "bizLocation": {
+     "id": "urn:epc:id:sgln:9520000.00001.0"
+    }
+   },
+   {
+    "type": "ObjectEvent",
+    "eventTime": "2026-03-02T11:12:00-05:00",
+    "eventTimeZoneOffset": "-05:00",
+    "action": "OBSERVE",
+    "bizStep": "decommissioning",
+    "epcList": [
+     "urn:epc:id:sscc:9520000.0000000001"
+    ],
+    "bizLocation": {
+     "id": "urn:epc:id:sgln:9520000.00001.0"
+    }
+   },
+   {
+    "type": "ObjectEvent",
+    "eventTime": "2026-03-02T11:13:00-05:00",
+    "eventTimeZoneOffset": "-05:00",
+    "action": "OBSERVE",
+    "bizStep": "inspecting",
+    "epcList": [
+     "urn:epc:id:sgtin:9520000.012345.DEMO0002"
+    ],
+    "bizLocation": {
+     "id": "urn:epc:id:sgln:9520000.00001.0"
+    },
+    "recordTime": "2026-03-02T11:00:00-05:00"
+   },
+   {
+    "type": "ObjectEvent",
+    "eventTime": "2026-03-02T11:14:00-05:00",
+    "eventTimeZoneOffset": "-05:00",
+    "action": "OBSERVE",
+    "bizStep": "inspecting",
+    "bizLocation": {
+     "id": "urn:epc:id:sgln:9520000.00001.0"
+    }
+   },
+   {
+    "type": "ObjectEvent",
+    "eventTime": "2026-03-02T11:15:00",
+    "eventTimeZoneOffset": "-05:00",
+    "action": "OBSERVE",
+    "bizStep": "inspecting",
+    "epcList": [
+     "urn:epc:id:sgtin:9520000.012345.DEMO0004"
+    ],
+    "bizLocation": {
+     "id": "urn:epc:id:sgln:9520000.00001.0"
+    }
+   },
+   {
+    "type": "ObjectEvent",
+    "eventTime": "2026-03-02T11:16:00-05:00",
+    "eventTimeZoneOffset": "-05:00",
+    "action": "MOVE",
+    "bizStep": "inspecting",
+    "epcList": [
+     "urn:epc:id:sgtin:9520000.012345.DEMO0004"
+    ],
+    "bizLocation": {
+     "id": "urn:epc:id:sgln:9520000.00001.0"
+    }
+   },
+   {
+    "type": "ObjectEvent",
+    "eventTime": "2026-03-02T11:17:00-05:00",
+    "eventTimeZoneOffset": "-05:00",
+    "action": "OBSERVE",
+    "bizStep": "inspecting",
+    "epcList": [
+     "urn:epc:id:sgtin:9520000.01234.DEMO0004"
+    ],
+    "bizLocation": {
+     "id": "urn:epc:id:sgln:9520000.00001.0"
+    }
+   },
+   {
+    "type": "ObjectEvent",
+    "eventTime": "2026-03-02T11:18:00-05:00",
+    "eventTimeZoneOffset": "-05:00",
+    "action": "OBSERVE",
+    "bizStep": "inspecting",
+    "epcList": [
+     "https://id.gs1.org/01/09520000123452/21/DEMO0004"
+    ],
+    "bizLocation": {
+     "id": "urn:epc:id:sgln:9520000.00001.0"
+    }
+   },
+   {
+    "type": "ObjectEvent",
+    "eventTime": "2026-03-02T11:19:00-05:00",
+    "eventTimeZoneOffset": "-05:00",
+    "action": "OBSERVE",
+    "bizStep": "inspecting",
+    "epcList": [
+     "urn:epc:id:sgtin:9520000.012345.DEMO~0004"
+    ],
+    "bizLocation": {
+     "id": "urn:epc:id:sgln:9520000.00001.0"
+    }
+   },
+   {
+    "type": "ObjectEvent",
+    "eventTime": "2026-03-02T11:20:00-05:00",
+    "eventTimeZoneOffset": "-05:00",
+    "action": "OBSERVE",
+    "bizStep": "inspecting",
+    "epcList": [
+     "urn:epc:id:sgtin:9520000.012345.DEMO0004",
+     "urn:epc:id:sgtin:9520000.012345.DEMO0004"
+    ],
+    "bizLocation": {
+     "id": "urn:epc:id:sgln:9520000.00001.0"
+    }
+   },
+   {
+    "type": "ObjectEvent",
+    "eventTime": "2026-03-02T11:21:00-05:00",
+    "eventTimeZoneOffset": "-05:00",
+    "action": "OBSERVE",
+    "bizStep": "https://ref.gs1.org/cbv/BizStep-shipping",
+    "epcList": [
+     "urn:epc:id:sgtin:9520000.012345.DEMO0004"
+    ],
+    "bizLocation": {
+     "id": "urn:epc:id:sgln:9520000.00001.0"
+    },
+    "disposition": "in_transit",
+    "sourceList": [
+     {
+      "type": "owning_party",
+      "source": "urn:epc:id:pgln:9520000.00001"
+     },
+     {
+      "type": "location",
+      "source": "urn:epc:id:sgln:9520000.00001.0"
+     }
+    ],
+    "destinationList": [
+     {
+      "type": "owning_party",
+      "destination": "urn:epc:id:pgln:9520000.00002"
+     },
+     {
+      "type": "location",
+      "destination": "urn:epc:id:sgln:9520000.00002.0"
+     }
+    ]
+   },
+   {
+    "type": "ObjectEvent",
+    "eventTime": "2026-03-02T11:22:00-05:00",
+    "eventTimeZoneOffset": "-05:00",
+    "action": "OBSERVE",
+    "bizStep": "https://ref.gs1.org/cbv/BizStep-shipping",
+    "epcList": [
+     "urn:epc:id:sgtin:9520000.012345.DEMO0004"
+    ],
+    "bizLocation": {
+     "id": "urn:epc:id:sgln:9520000.00001.0"
+    },
+    "disposition": "in_transit",
+    "bizTransactionList": [
+     {
+      "type": "po",
+      "bizTransaction": "urn:epcglobal:cbv:bt:DEMO:PO-1001"
+     },
+     {
+      "type": "desadv",
+      "bizTransaction": "urn:epcglobal:cbv:bt:DEMO:ASN-1001"
+     }
+    ],
+    "destinationList": [
+     {
+      "type": "owning_party",
+      "destination": "urn:epc:id:pgln:9520000.00002"
+     },
+     {
+      "type": "location",
+      "destination": "urn:epc:id:sgln:9520000.00002.0"
+     }
+    ]
+   }
+  ]
+ }
+}

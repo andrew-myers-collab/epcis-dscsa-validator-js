@@ -1,0 +1,29 @@
+{
+ "events": 5,
+ "findings": [
+  {
+   "file": "samples/edge-extension.xml",
+   "index": 2,
+   "event_id": null,
+   "rule": "ORD001",
+   "severity": "ERROR",
+   "message": "urn:epc:id:sgtin:9520000.012345.DEMO0400 has no earlier commissioning event"
+  },
+  {
+   "file": "samples/edge-extension.xml",
+   "index": 2,
+   "event_id": null,
+   "rule": "SCH006",
+   "severity": "WARN",
+   "message": "eventTimeZoneOffset -05:00 differs from the offset in eventTime"
+  }
+ ],
+ "summary": {
+  "files": [
+   "samples/edge-extension.xml"
+  ],
+  "profile": "basic",
+  "errors": 1,
+  "warnings": 1
+ }
+}

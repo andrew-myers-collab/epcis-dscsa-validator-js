@@ -1,0 +1,13 @@
+{
+ "events": 19,
+ "findings": [],
+ "summary": {
+  "files": [
+   "samples/good-2.0.json",
+   "samples/good-receive-1.2.xml"
+  ],
+  "profile": "dscsa",
+  "errors": 0,
+  "warnings": 0
+ }
+}

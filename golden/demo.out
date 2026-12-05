@@ -1,0 +1,49 @@
+== check good files (profile dscsa)
+good-2.0.json + good-receive-1.2.xml: 19 events, 0 ERROR, 0 WARN (profile dscsa)
+
+== check bad.json (profile dscsa): one planted problem per rule
+bad.json#4: AGG001 ERROR child urn:epc:id:sgtin:9520000.012345.DEMO0003 is already in urn:epc:id:sscc:9520000.0000000001
+bad.json#5: AGG002 ERROR DELETE names child urn:epc:id:sgtin:9520000.012345.DEMO0001, which is not in urn:epc:id:sscc:9520000.0000000002
+bad.json#6: AGG003 ERROR parent urn:epc:id:sscc:9520000.0000000003 is also a child
+bad.json#7: ORD002 ERROR urn:epc:id:sgtin:9520000.012345.DEMO0001 is commissioned twice
+bad.json#8: ORD001 ERROR urn:epc:id:sgtin:9520000.012345.DEMO0099 has no earlier commissioning event
+bad.json#9: DSC001 ERROR commissioning ILMD has no itemExpirationDate
+bad.json#11: ORD003 ERROR event on urn:epc:id:sgtin:9520000.012345.DEMO0005 after its decommissioning or destroying
+bad.json#12: AGG006 WARN decommissioning of urn:epc:id:sscc:9520000.0000000001, which still has 2 children
+bad.json#13: ORD004 ERROR recordTime 2026-03-02T11:00:00-05:00 is earlier than eventTime 2026-03-02T11:13:00-05:00
+bad.json#14: SCH002 ERROR ObjectEvent has no EPCs and no quantities
+bad.json#15: SCH003 ERROR eventTime '2026-03-02T11:15:00' is not ISO 8601 with an offset
+bad.json#16: SCH004 ERROR action 'MOVE' is not ADD, OBSERVE or DELETE
+bad.json#17: ID001 ERROR urn:epc:id:sgtin:9520000.01234.DEMO0004: sgtin company prefix + item reference must be 13 digits, got 12
+bad.json#18: ID002 ERROR https://id.gs1.org/01/09520000123452/21/DEMO0004: check digit of 09520000123452 is wrong, expected 1
+bad.json#19: ID003 ERROR urn:epc:id:sgtin:9520000.012345.DEMO~0004: serial 'DEMO~0004' has characters outside GS1 set 82: ~
+bad.json#20: ID004 ERROR urn:epc:id:sgtin:9520000.012345.DEMO0004 appears twice in epcList
+bad.json#21: DSC002 ERROR shipping event has no business transaction of type po, inv or desadv
+bad.json#22: DSC003 ERROR shipping event has no owning_party source
+bad.json: 22 events, 17 ERROR, 1 WARN (profile dscsa)
+
+== trace urn:epc:id:sgtin:9520000.012345.DEMO0001
+2026-03-02T09:01:00-05:00  commissioning  ADD  active  urn:epc:id:sgln:9520000.00001.0
+2026-03-02T09:20:00-05:00  packing  ADD  container_closed  urn:epc:id:sgln:9520000.00001.0
+2026-03-02T09:25:00-05:00  packing  ADD  container_closed  urn:epc:id:sgln:9520000.00001.0  (via parent urn:epc:id:sscc:9520000.0000000001)
+2026-03-02T10:00:00-05:00  shipping  OBSERVE  in_transit  urn:epc:id:sgln:9520000.00001.0  (via parent urn:epc:id:sscc:9520000.0000000100)
+2026-03-04T08:00:00-06:00  receiving  OBSERVE  in_progress  urn:epc:id:sgln:9520000.00002.0  (via parent urn:epc:id:sscc:9520000.0000000100)
+2026-03-04T08:30:00-06:00  unpacking  DELETE  -  urn:epc:id:sgln:9520000.00002.0  (via parent urn:epc:id:sscc:9520000.0000000100)
+2026-03-04T09:00:00-06:00  storing  OBSERVE  sellable_not_accessible  urn:epc:id:sgln:9520000.00002.0  (via parent urn:epc:id:sscc:9520000.0000000001)
+
+== hierarchy at 2026-03-02T14:30:00Z (after packing, before shipping)
+urn:epc:id:sscc:9520000.0000000100
+  urn:epc:id:sscc:9520000.0000000001
+    urn:epc:id:sgtin:9520000.012345.DEMO0001
+    urn:epc:id:sgtin:9520000.012345.DEMO0002
+    urn:epc:id:sgtin:9520000.012345.DEMO0003
+    urn:epc:id:sgtin:9520000.012345.DEMO0004
+    urn:epc:id:sgtin:9520000.012345.DEMO0005
+    urn:epc:id:sgtin:9520000.012345.DEMO0006
+  urn:epc:id:sscc:9520000.0000000002
+    urn:epc:id:sgtin:9520000.012345.DEMO0007
+    urn:epc:id:sgtin:9520000.012345.DEMO0008
+    urn:epc:id:sgtin:9520000.012345.DEMO0009
+    urn:epc:id:sgtin:9520000.012345.DEMO0010
+    urn:epc:id:sgtin:9520000.012345.DEMO0011
+    urn:epc:id:sgtin:9520000.012345.DEMO0012

@@ -1,0 +1,157 @@
+{
+ "events": 22,
+ "findings": [
+  {
+   "file": "samples/bad.json",
+   "index": 4,
+   "event_id": null,
+   "rule": "AGG001",
+   "severity": "ERROR",
+   "message": "child urn:epc:id:sgtin:9520000.012345.DEMO0003 is already in urn:epc:id:sscc:9520000.0000000001"
+  },
+  {
+   "file": "samples/bad.json",
+   "index": 5,
+   "event_id": null,
+   "rule": "AGG002",
+   "severity": "ERROR",
+   "message": "DELETE names child urn:epc:id:sgtin:9520000.012345.DEMO0001, which is not in urn:epc:id:sscc:9520000.0000000002"
+  },
+  {
+   "file": "samples/bad.json",
+   "index": 6,
+   "event_id": null,
+   "rule": "AGG003",
+   "severity": "ERROR",
+   "message": "parent urn:epc:id:sscc:9520000.0000000003 is also a child"
+  },
+  {
+   "file": "samples/bad.json",
+   "index": 7,
+   "event_id": null,
+   "rule": "ORD002",
+   "severity": "ERROR",
+   "message": "urn:epc:id:sgtin:9520000.012345.DEMO0001 is commissioned twice"
+  },
+  {
+   "file": "samples/bad.json",
+   "index": 8,
+   "event_id": null,
+   "rule": "ORD001",
+   "severity": "ERROR",
+   "message": "urn:epc:id:sgtin:9520000.012345.DEMO0099 has no earlier commissioning event"
+  },
+  {
+   "file": "samples/bad.json",
+   "index": 9,
+   "event_id": null,
+   "rule": "DSC001",
+   "severity": "ERROR",
+   "message": "commissioning ILMD has no itemExpirationDate"
+  },
+  {
+   "file": "samples/bad.json",
+   "index": 11,
+   "event_id": null,
+   "rule": "ORD003",
+   "severity": "ERROR",
+   "message": "event on urn:epc:id:sgtin:9520000.012345.DEMO0005 after its decommissioning or destroying"
+  },
+  {
+   "file": "samples/bad.json",
+   "index": 12,
+   "event_id": null,
+   "rule": "AGG006",
+   "severity": "WARN",
+   "message": "decommissioning of urn:epc:id:sscc:9520000.0000000001, which still has 2 children"
+  },
+  {
+   "file": "samples/bad.json",
+   "index": 13,
+   "event_id": null,
+   "rule": "ORD004",
+   "severity": "ERROR",
+   "message": "recordTime 2026-03-02T11:00:00-05:00 is earlier than eventTime 2026-03-02T11:13:00-05:00"
+  },
+  {
+   "file": "samples/bad.json",
+   "index": 14,
+   "event_id": null,
+   "rule": "SCH002",
+   "severity": "ERROR",
+   "message": "ObjectEvent has no EPCs and no quantities"
+  },
+  {
+   "file": "samples/bad.json",
+   "index": 15,
+   "event_id": null,
+   "rule": "SCH003",
+   "severity": "ERROR",
+   "message": "eventTime '2026-03-02T11:15:00' is not ISO 8601 with an offset"
+  },
+  {
+   "file": "samples/bad.json",
+   "index": 16,
+   "event_id": null,
+   "rule": "SCH004",
+   "severity": "ERROR",
+   "message": "action 'MOVE' is not ADD, OBSERVE or DELETE"
+  },
+  {
+   "file": "samples/bad.json",
+   "index": 17,
+   "event_id": null,
+   "rule": "ID001",
+   "severity": "ERROR",
+   "message": "urn:epc:id:sgtin:9520000.01234.DEMO0004: sgtin company prefix + item reference must be 13 digits, got 12"
+  },
+  {
+   "file": "samples/bad.json",
+   "index": 18,
+   "event_id": null,
+   "rule": "ID002",
+   "severity": "ERROR",
+   "message": "https://id.gs1.org/01/09520000123452/21/DEMO0004: check digit of 09520000123452 is wrong, expected 1"
+  },
+  {
+   "file": "samples/bad.json",
+   "index": 19,
+   "event_id": null,
+   "rule": "ID003",
+   "severity": "ERROR",
+   "message": "urn:epc:id:sgtin:9520000.012345.DEMO~0004: serial 'DEMO~0004' has characters outside GS1 set 82: ~"
+  },
+  {
+   "file": "samples/bad.json",
+   "index": 20,
+   "event_id": null,
+   "rule": "ID004",
+   "severity": "ERROR",
+   "message": "urn:epc:id:sgtin:9520000.012345.DEMO0004 appears twice in epcList"
+  },
+  {
+   "file": "samples/bad.json",
+   "index": 21,
+   "event_id": null,
+   "rule": "DSC002",
+   "severity": "ERROR",
+   "message": "shipping event has no business transaction of type po, inv or desadv"
+  },
+  {
+   "file": "samples/bad.json",
+   "index": 22,
+   "event_id": null,
+   "rule": "DSC003",
+   "severity": "ERROR",
+   "message": "shipping event has no owning_party source"
+  }
+ ],
+ "summary": {
+  "files": [
+   "samples/bad.json"
+  ],
+  "profile": "dscsa",
+  "errors": 17,
+  "warnings": 1
+ }
+}

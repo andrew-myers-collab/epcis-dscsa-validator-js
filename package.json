@@ -1,0 +1,13 @@
+{
+  "name": "epcis-dscsa-validator-js",
+  "version": "1.0.0",
+  "description": "Check GS1 EPCIS 2.0 JSON and 1.2 XML files for pharma serialization (JavaScript port).",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test",
+    "demo": "node bin/cli.js demo"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

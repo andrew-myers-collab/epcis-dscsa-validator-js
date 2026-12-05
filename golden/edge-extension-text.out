@@ -1,0 +1,3 @@
+samples/edge-extension.xml#2: ORD001 ERROR urn:epc:id:sgtin:9520000.012345.DEMO0400 has no earlier commissioning event
+samples/edge-extension.xml#2: SCH006 WARN eventTimeZoneOffset -05:00 differs from the offset in eventTime
+samples/edge-extension.xml: 5 events, 1 ERROR, 1 WARN (profile dscsa)

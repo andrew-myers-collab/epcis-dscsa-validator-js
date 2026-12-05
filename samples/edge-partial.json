@@ -1,0 +1,46 @@
+{
+ "@context": ["https://ref.gs1.org/standards/epcis/epcis-context.jsonld"],
+ "type": "EPCISDocument",
+ "schemaVersion": "2.0",
+ "epcisBody": {
+  "eventList": [
+   {
+    "type": "ObjectEvent", "eventTime": "2026-03-02T09:00:00-05:00", "eventTimeZoneOffset": "-05:00",
+    "action": "OBSERVE", "bizStep": "receiving",
+    "epcList": ["urn:epc:id:sscc:9520000.0000000200", "https://id.gs1.org/01/09520000123451/21/DEMO0001"],
+    "bizLocation": {"id": "urn:epc:id:sgln:9520000.00002.0"}
+   },
+   {
+    "type": "ObjectEvent", "eventTime": "2026-03-02T09:05:00-05:00", "eventTimeZoneOffset": "+01:00",
+    "action": "OBSERVE", "bizStep": "urn:epcglobal:cbv:bizstep:flying", "disposition": "hovering",
+    "epcList": ["urn:epc:id:sgtin:9520000.012345.DEMO%2F1"]
+   },
+   {
+    "type": "ObjectEvent", "eventTime": "2026-03-02T09:10:00-05:00", "eventTimeZoneOffset": "-05:00",
+    "action": "OBSERVE", "bizStep": "inspecting",
+    "epcList": ["urn:epc:id:sgtin:9520000.012345.DEMOé0001"],
+    "quantityList": [{"epcClass": "urn:epc:class:lgtin:9520000.01234.DEMOLOT1", "quantity": 5}]
+   },
+   {
+    "type": "ObjectEvent", "eventTime": "2026-03-02 09:15:00-05:00", "eventTimeZoneOffset": "-05:00",
+    "action": "ADD", "bizStep": "commissioning", "disposition": "active",
+    "epcList": ["urn:epc:id:sgtin:9520000.012345.DEMO0300"],
+    "ilmd": {"cbvmda:lotNumber": 77, "cbvmda:itemExpirationDate": "2026-01-31"}
+   },
+   {
+    "type": "ObjectEvent", "eventTime": "2026-03-02T09:20:00-05:00", "eventTimeZoneOffset": "-05:00",
+    "action": "OBSERVE", "bizStep": "shipping", "disposition": "in_transit",
+    "epcList": ["urn:epc:id:sgtin:9520000.012345.DEMO0300"],
+    "bizTransactionList": [{"type": "urn:epcglobal:cbv:btt:inv", "bizTransaction": "urn:epcglobal:cbv:bt:DEMO:INV-1"}],
+    "sourceList": [{"type": "owning_party", "source": "urn:epc:id:pgln:9520000.00001"}],
+    "destinationList": [{"type": "location", "destination": "urn:epc:id:sgln:9520000.0002.0"}]
+   },
+   {
+    "type": "ObjectEvent", "eventTime": "2099-01-01T00:00:00Z", "eventTimeZoneOffset": "+00:00",
+    "action": "OBSERVE", "bizStep": "storing", "epcList": ["urn:epc:id:sscc:9520000.0000000200"]
+   },
+   {"type": "FooEvent", "eventTime": "2026-03-02T09:25:00-05:00"},
+   5
+  ]
+ }
+}

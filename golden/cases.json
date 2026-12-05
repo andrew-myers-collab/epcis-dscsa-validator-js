@@ -1,0 +1,202 @@
+[
+ {
+  "name": "clean-check-json",
+  "argv": [
+   "check",
+   "samples/good-2.0.json",
+   "samples/good-receive-1.2.xml",
+   "--profile",
+   "dscsa",
+   "--now",
+   "2026-06-01T00:00:00Z",
+   "--format",
+   "json"
+  ],
+  "exit": 0,
+  "output": "golden/clean-check-json.out"
+ },
+ {
+  "name": "clean-check-text",
+  "argv": [
+   "check",
+   "samples/good-2.0.json",
+   "samples/good-receive-1.2.xml",
+   "--profile",
+   "dscsa",
+   "--now",
+   "2026-06-01T00:00:00Z"
+  ],
+  "exit": 0,
+  "output": "golden/clean-check-text.out"
+ },
+ {
+  "name": "defects-check-json",
+  "argv": [
+   "check",
+   "samples/bad.json",
+   "--profile",
+   "dscsa",
+   "--now",
+   "2026-06-01T00:00:00Z",
+   "--format",
+   "json"
+  ],
+  "exit": 1,
+  "output": "golden/defects-check-json.out"
+ },
+ {
+  "name": "defects-check-basic-text",
+  "argv": [
+   "check",
+   "samples/bad.json",
+   "--now",
+   "2026-06-01T00:00:00Z"
+  ],
+  "exit": 1,
+  "output": "golden/defects-check-basic-text.out"
+ },
+ {
+  "name": "edge-partial-json",
+  "argv": [
+   "check",
+   "samples/edge-partial.json",
+   "--partial",
+   "--profile",
+   "dscsa",
+   "--now",
+   "2026-06-01T00:00:00Z",
+   "--format",
+   "json"
+  ],
+  "exit": 1,
+  "output": "golden/edge-partial-json.out"
+ },
+ {
+  "name": "edge-partial-strict-text",
+  "argv": [
+   "check",
+   "samples/edge-partial.json",
+   "--now",
+   "2026-06-01T00:00:00Z"
+  ],
+  "exit": 1,
+  "output": "golden/edge-partial-strict-text.out"
+ },
+ {
+  "name": "edge-extension-text",
+  "argv": [
+   "check",
+   "samples/edge-extension.xml",
+   "--profile",
+   "dscsa",
+   "--now",
+   "2026-06-01T00:00:00Z"
+  ],
+  "exit": 1,
+  "output": "golden/edge-extension-text.out"
+ },
+ {
+  "name": "edge-extension-json",
+  "argv": [
+   "--format",
+   "json",
+   "check",
+   "samples/edge-extension.xml",
+   "--now",
+   "2026-06-01T00:00:00Z"
+  ],
+  "exit": 1,
+  "output": "golden/edge-extension-json.out"
+ },
+ {
+  "name": "trace-text",
+  "argv": [
+   "trace",
+   "samples/good-2.0.json",
+   "samples/good-receive-1.2.xml",
+   "--epc",
+   "urn:epc:id:sgtin:9520000.012345.DEMO0001"
+  ],
+  "exit": 0,
+  "output": "golden/trace-text.out"
+ },
+ {
+  "name": "trace-json",
+  "argv": [
+   "trace",
+   "samples/good-2.0.json",
+   "samples/good-receive-1.2.xml",
+   "--epc",
+   "https://id.gs1.org/01/09520000123451/21/DEMO0001",
+   "--format",
+   "json"
+  ],
+  "exit": 0,
+  "output": "golden/trace-json.out"
+ },
+ {
+  "name": "trace-extension-text",
+  "argv": [
+   "trace",
+   "samples/edge-extension.xml",
+   "--epc",
+   "urn:epc:id:sgtin:9520000.012345.DEMO0401"
+  ],
+  "exit": 0,
+  "output": "golden/trace-extension-text.out"
+ },
+ {
+  "name": "hierarchy-text",
+  "argv": [
+   "hierarchy",
+   "samples/good-2.0.json",
+   "samples/good-receive-1.2.xml",
+   "--at",
+   "2026-03-02T14:30:00Z"
+  ],
+  "exit": 0,
+  "output": "golden/hierarchy-text.out"
+ },
+ {
+  "name": "hierarchy-json",
+  "argv": [
+   "hierarchy",
+   "samples/good-2.0.json",
+   "samples/good-receive-1.2.xml",
+   "--at",
+   "2026-03-05T00:00:00Z",
+   "--format",
+   "json"
+  ],
+  "exit": 0,
+  "output": "golden/hierarchy-json.out"
+ },
+ {
+  "name": "demo",
+  "argv": [
+   "demo"
+  ],
+  "exit": 0,
+  "output": "golden/demo.out"
+ },
+ {
+  "name": "error-missing-file",
+  "argv": [
+   "check",
+   "samples/no-such-file.json"
+  ],
+  "exit": 2,
+  "output": "golden/error-missing-file.out"
+ },
+ {
+  "name": "error-bad-now",
+  "argv": [
+   "check",
+   "samples/good-2.0.json",
+   "--now",
+   "yesterday"
+  ],
+  "exit": 2,
+  "output": "golden/error-bad-now.out"
+ }
+]

@@ -1,0 +1,14 @@
+samples/edge-partial.json#1: ORD001 ERROR https://id.gs1.org/01/09520000123451/21/DEMO0001 has no earlier commissioning event
+samples/edge-partial.json#1: ORD006 WARN urn:epc:id:sscc:9520000.0000000200 is received with no earlier shipping event
+samples/edge-partial.json#1: ORD006 WARN https://id.gs1.org/01/09520000123451/21/DEMO0001 is received with no earlier shipping event
+samples/edge-partial.json#2: ORD001 ERROR urn:epc:id:sgtin:9520000.012345.DEMO%2F1 has no earlier commissioning event
+samples/edge-partial.json#2: SCH005 WARN bizStep 'flying' is not in the built-in CBV list
+samples/edge-partial.json#2: SCH005 WARN disposition 'hovering' is not in the built-in CBV list
+samples/edge-partial.json#2: SCH006 WARN eventTimeZoneOffset +01:00 differs from the offset in eventTime
+samples/edge-partial.json#3: ID001 ERROR urn:epc:class:lgtin:9520000.01234.DEMOLOT1: lgtin company prefix + item reference must be 13 digits, got 12
+samples/edge-partial.json#3: ID003 ERROR urn:epc:id:sgtin:9520000.012345.DEMOé0001: serial 'DEMOé0001' has characters outside GS1 set 82: é
+samples/edge-partial.json#5: ID001 ERROR urn:epc:id:sgln:9520000.0002.0: sgln company prefix + location reference must be 12 digits, got 11
+samples/edge-partial.json#6: ORD005 ERROR eventTime 2099-01-01T00:00:00Z is later than now (2026-06-01T00:00:00+00:00)
+samples/edge-partial.json#7: SCH001 ERROR unknown event type 'FooEvent'
+samples/edge-partial.json#8: SCH001 ERROR unknown event type 'None'
+samples/edge-partial.json: 8 events, 8 ERROR, 5 WARN (profile basic)

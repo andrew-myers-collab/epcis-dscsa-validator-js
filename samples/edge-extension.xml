@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Edge case: EPCIS 1.2 with extension wrappers, CDATA, entities and mixed prefixes. -->
+<x:EPCISDocument xmlns:x="urn:epcglobal:epcis:xsd:1" xmlns:y="urn:example:other" xmlns:cbvmda="urn:epcglobal:cbv:mda">
+ <EPCISBody>
+  <EventList>
+   <ObjectEvent>
+    <eventTime>2026-03-02T09:00:00-05:00</eventTime>
+    <eventTimeZoneOffset>-05:00</eventTimeZoneOffset>
+    <epcList><epc>urn:epc:id:sgtin:9520000.012345.DEMO0400</epc></epcList>
+    <action>ADD</action>
+    <bizStep>urn:epcglobal:cbv:bizstep:commissioning</bizStep>
+    <extension>
+     <ilmd><cbvmda:lotNumber><![CDATA[DEMOLOT&1]]></cbvmda:lotNumber><cbvmda:itemExpirationDate>2028-03-31</cbvmda:itemExpirationDate></ilmd>
+    </extension>
+   </ObjectEvent>
+   <y:ObjectEvent>
+    <eventTime>2026-03-02T09:10:00Z</eventTime>
+    <eventTimeZoneOffset>-05:00</eventTimeZoneOffset>
+    <epcList><epc>urn:epc:id:sgtin:9520000.012345.DEMO0400</epc></epcList>
+    <action>OBSERVE</action>
+    <bizStep>inspecting</bizStep><!-- comment inside -->
+    <disposition>urn:epcglobal:cbv:disp:active</disposition>
+    <bizLocation><id>urn:epc:id:sgln:9520000.00001.0</id></bizLocation>
+   </y:ObjectEvent>
+   <extension>
+    <TransformationEvent>
+     <eventTime>2026-03-02T10:00:00-05:00</eventTime>
+     <eventTimeZoneOffset>-05:00</eventTimeZoneOffset>
+     <inputEPCList><epc>urn:epc:id:sgtin:9520000.012345.DEMO0400</epc></inputEPCList>
+     <outputEPCList><epc>urn:epc:id:sgtin:9520000.012345.DEMO0401</epc></outputEPCList>
+     <bizStep>urn:epcglobal:cbv:bizstep:repackaging</bizStep>
+     <bizLocation><id>urn:epc:id:sgln:9520000.00001.0</id></bizLocation>
+    </TransformationEvent>
+   </extension>
+   <AggregationEvent>
+    <eventTime>2026-03-02T10:30:00-05:00</eventTime>
+    <eventTimeZoneOffset>-05:00</eventTimeZoneOffset>
+    <parentID>urn:epc:id:sscc:9520000.0000000400</parentID>
+    <childEPCs><epc>urn:epc:id:sgtin:9520000.012345.DEMO0401</epc></childEPCs>
+    <action>ADD</action>
+    <bizStep>urn:epcglobal:cbv:bizstep:packing</bizStep>
+    <bizLocation><id>urn:epc:id:sgln:9520000.00001.0</id></bizLocation>
+   </AggregationEvent>
+   <ObjectEvent>
+    <eventTime>2026-03-02T11:00:00-05:00</eventTime>
+    <eventTimeZoneOffset>-05:00</eventTimeZoneOffset>
+    <epcList><epc>urn:epc:id:sgtin:9520000.012345.DEMO0400</epc></epcList>
+    <action>OBSERVE</action>
+    <bizStep>inspecting</bizStep>
+    <bizLocation><id>urn:epc:id:sgln:9520000.00002.0</id></bizLocation>
+   </ObjectEvent>
+  </EventList>
+ </EPCISBody>
+</x:EPCISDocument>

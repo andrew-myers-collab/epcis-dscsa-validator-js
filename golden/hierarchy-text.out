@@ -1,0 +1,15 @@
+urn:epc:id:sscc:9520000.0000000100
+  urn:epc:id:sscc:9520000.0000000001
+    urn:epc:id:sgtin:9520000.012345.DEMO0001
+    urn:epc:id:sgtin:9520000.012345.DEMO0002
+    urn:epc:id:sgtin:9520000.012345.DEMO0003
+    urn:epc:id:sgtin:9520000.012345.DEMO0004
+    urn:epc:id:sgtin:9520000.012345.DEMO0005
+    urn:epc:id:sgtin:9520000.012345.DEMO0006
+  urn:epc:id:sscc:9520000.0000000002
+    urn:epc:id:sgtin:9520000.012345.DEMO0007
+    urn:epc:id:sgtin:9520000.012345.DEMO0008
+    urn:epc:id:sgtin:9520000.012345.DEMO0009
+    urn:epc:id:sgtin:9520000.012345.DEMO0010
+    urn:epc:id:sgtin:9520000.012345.DEMO0011
+    urn:epc:id:sgtin:9520000.012345.DEMO0012

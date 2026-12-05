@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<epcis:EPCISDocument xmlns:epcis="urn:epcglobal:epcis:xsd:1" schemaVersion="1.2"
+    creationDate="2026-03-04T09:00:00Z">
+ <EPCISBody>
+  <EventList>
+   <ObjectEvent>
+    <eventTime>2026-03-04T08:00:00-06:00</eventTime>
+    <eventTimeZoneOffset>-06:00</eventTimeZoneOffset>
+    <baseExtension><eventID>urn:uuid:00000000-0000-4000-8000-000000000017</eventID></baseExtension>
+    <epcList><epc>urn:epc:id:sscc:9520000.0000000100</epc></epcList>
+    <action>OBSERVE</action>
+    <bizStep>urn:epcglobal:cbv:bizstep:receiving</bizStep>
+    <disposition>urn:epcglobal:cbv:disp:in_progress</disposition>
+    <readPoint><id>urn:epc:id:sgln:9520000.00002.0</id></readPoint>
+    <bizLocation><id>urn:epc:id:sgln:9520000.00002.0</id></bizLocation>
+    <bizTransactionList>
+     <bizTransaction type="urn:epcglobal:cbv:btt:po">urn:epcglobal:cbv:bt:DEMO:PO-1001</bizTransaction>
+    </bizTransactionList>
+    <extension>
+     <sourceList><source type="urn:epcglobal:cbv:sdt:owning_party">urn:epc:id:pgln:9520000.00001</source></sourceList>
+     <destinationList><destination type="urn:epcglobal:cbv:sdt:owning_party">urn:epc:id:pgln:9520000.00002</destination></destinationList>
+    </extension>
+   </ObjectEvent>
+   <AggregationEvent>
+    <eventTime>2026-03-04T08:30:00-06:00</eventTime>
+    <eventTimeZoneOffset>-06:00</eventTimeZoneOffset>
+    <parentID>urn:epc:id:sscc:9520000.0000000100</parentID>
+    <childEPCs/>
+    <action>DELETE</action>
+    <bizStep>urn:epcglobal:cbv:bizstep:unpacking</bizStep>
+    <bizLocation><id>urn:epc:id:sgln:9520000.00002.0</id></bizLocation>
+   </AggregationEvent>
+   <ObjectEvent>
+    <eventTime>2026-03-04T09:00:00-06:00</eventTime>
+    <eventTimeZoneOffset>-06:00</eventTimeZoneOffset>
+    <epcList><epc>urn:epc:id:sscc:9520000.0000000001</epc><epc>urn:epc:id:sscc:9520000.0000000002</epc></epcList>
+    <action>OBSERVE</action>
+    <bizStep>urn:epcglobal:cbv:bizstep:storing</bizStep>
+    <disposition>urn:epcglobal:cbv:disp:sellable_not_accessible</disposition>
+    <bizLocation><id>urn:epc:id:sgln:9520000.00002.0</id></bizLocation>
+   </ObjectEvent>
+  </EventList>
+ </EPCISBody>
+</epcis:EPCISDocument>

@@ -1,0 +1,72 @@
+[
+ {
+  "file": "samples/good-2.0.json",
+  "index": 1,
+  "event_time": "2026-03-02T09:01:00-05:00",
+  "biz_step": "commissioning",
+  "action": "ADD",
+  "disposition": "active",
+  "location": "urn:epc:id:sgln:9520000.00001.0",
+  "via_parent": null
+ },
+ {
+  "file": "samples/good-2.0.json",
+  "index": 13,
+  "event_time": "2026-03-02T09:20:00-05:00",
+  "biz_step": "packing",
+  "action": "ADD",
+  "disposition": "container_closed",
+  "location": "urn:epc:id:sgln:9520000.00001.0",
+  "via_parent": null
+ },
+ {
+  "file": "samples/good-2.0.json",
+  "index": 15,
+  "event_time": "2026-03-02T09:25:00-05:00",
+  "biz_step": "packing",
+  "action": "ADD",
+  "disposition": "container_closed",
+  "location": "urn:epc:id:sgln:9520000.00001.0",
+  "via_parent": "urn:epc:id:sscc:9520000.0000000001"
+ },
+ {
+  "file": "samples/good-2.0.json",
+  "index": 16,
+  "event_time": "2026-03-02T10:00:00-05:00",
+  "biz_step": "shipping",
+  "action": "OBSERVE",
+  "disposition": "in_transit",
+  "location": "urn:epc:id:sgln:9520000.00001.0",
+  "via_parent": "urn:epc:id:sscc:9520000.0000000100"
+ },
+ {
+  "file": "samples/good-receive-1.2.xml",
+  "index": 1,
+  "event_time": "2026-03-04T08:00:00-06:00",
+  "biz_step": "receiving",
+  "action": "OBSERVE",
+  "disposition": "in_progress",
+  "location": "urn:epc:id:sgln:9520000.00002.0",
+  "via_parent": "urn:epc:id:sscc:9520000.0000000100"
+ },
+ {
+  "file": "samples/good-receive-1.2.xml",
+  "index": 2,
+  "event_time": "2026-03-04T08:30:00-06:00",
+  "biz_step": "unpacking",
+  "action": "DELETE",
+  "disposition": null,
+  "location": "urn:epc:id:sgln:9520000.00002.0",
+  "via_parent": "urn:epc:id:sscc:9520000.0000000100"
+ },
+ {
+  "file": "samples/good-receive-1.2.xml",
+  "index": 3,
+  "event_time": "2026-03-04T09:00:00-06:00",
+  "biz_step": "storing",
+  "action": "OBSERVE",
+  "disposition": "sellable_not_accessible",
+  "location": "urn:epc:id:sgln:9520000.00002.0",
+  "via_parent": "urn:epc:id:sscc:9520000.0000000001"
+ }
+]
