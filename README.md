@@ -1,5 +1,7 @@
 # epcis-dscsa-validator-js
 
+[![ci](https://github.com/andrew-myers-collab/epcis-dscsa-validator-js/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/epcis-dscsa-validator-js/actions/workflows/ci.yml)
+
 JavaScript (Node 22, no dependencies) port of `epcis-dscsa-validator`, a checker for GS1 EPCIS event files
 in pharma serialization. A file can be well-formed and still be wrong: an identifier with a bad structure, an
 item shipped before it was commissioned, a case packed into two pallets. This tool reads EPCIS 2.0
